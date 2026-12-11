@@ -1,0 +1,80 @@
+{
+ "actions": [],
+ "creation": "2026-12-11 21:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "dimensions_section",
+  "length_field",
+  "width_field",
+  "height_field",
+  "dimension_unit",
+  "advanced_section",
+  "hansatic_origin"
+ ],
+ "fields": [
+  {
+   "description": "Item fields that hold length, width and height. Leave empty to detect custom_length, custom_width and custom_height automatically.",
+   "fieldname": "dimensions_section",
+   "fieldtype": "Section Break",
+   "label": "Item dimensions"
+  },
+  {
+   "fieldname": "length_field",
+   "fieldtype": "Data",
+   "label": "Length field"
+  },
+  {
+   "fieldname": "width_field",
+   "fieldtype": "Data",
+   "label": "Width field"
+  },
+  {
+   "fieldname": "height_field",
+   "fieldtype": "Data",
+   "label": "Height field"
+  },
+  {
+   "default": "cm",
+   "fieldname": "dimension_unit",
+   "fieldtype": "Select",
+   "label": "Dimension unit",
+   "options": "mm\ncm\nm\nin\nft"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "advanced_section",
+   "fieldtype": "Section Break",
+   "label": "Advanced"
+  },
+  {
+   "default": "https://hansatic.com",
+   "fieldname": "hansatic_origin",
+   "fieldtype": "Data",
+   "label": "Hansatic address"
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-12-11 21:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Hansatic Load Plan",
+ "name": "Hansatic Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}
