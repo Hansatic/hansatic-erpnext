@@ -1,4 +1,5 @@
 [project]
+license = { file = "license.txt" }
 name = "hansatic_load_plan"
 authors = [{ name = "Hansatic", email = "contact@hansatic.com" }]
 description = "Plan truck and container loads from ERPNext orders"

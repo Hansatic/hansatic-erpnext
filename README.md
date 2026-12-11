@@ -21,3 +21,7 @@ are called something else, set them in **Hansatic Settings**, with their unit.
 Weights come from the Item's *Weight Per Unit* and *Weight UOM*.
 
 Support: contact@hansatic.com
+
+## License
+
+MIT. See license.txt.
